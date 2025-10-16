@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ring: 124 58 237;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-feature-settings: "ss01" on, "ss02" on, "ss03" on;
+}
+
+.glass {
+  background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.neon-border {
+  box-shadow: 0 0 0 1px rgba(124, 58, 237, 0.4) inset, 0 0 24px rgba(124,58,237,0.25);
+}
